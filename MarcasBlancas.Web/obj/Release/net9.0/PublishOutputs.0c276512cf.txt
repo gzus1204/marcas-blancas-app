@@ -1,0 +1,7 @@
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\MarcasBlancas.Web.exe
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\appsettings.Development.json
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\appsettings.json
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\MarcasBlancas.Web.dll
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\MarcasBlancas.Web.deps.json
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\MarcasBlancas.Web.runtimeconfig.json
+C:\Users\Jesus\marcas-blancas-app\MarcasBlancas.Web\bin\Release\net9.0\publish\MarcasBlancas.Web.pdb
